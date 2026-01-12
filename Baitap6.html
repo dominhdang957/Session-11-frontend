@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>News Slider</title>
+<style>
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background: #ffffff;
+}
+
+.wrapper {
+    width: 1100px;
+    margin: 40px auto;
+}
+
+.slider {
+    position: relative;
+    height: 420px;
+    border-radius: 8px;
+    overflow: hidden;
+    background-image: url("https://images.unsplash.com/photo-1508098682722-e99c43a406b2");
+    background-size: cover;
+    background-position: center;
+}
+
+.overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(to right, rgba(0,0,0,0.75), rgba(0,0,0,0.2));
+}
+
+.content {
+    position: absolute;
+    bottom: 50px;
+    left: 50px;
+    color: white;
+    max-width: 650px;
+}
+
+.tag {
+    display: inline-block;
+    padding: 6px 14px;
+    border: 1px solid white;
+    border-radius: 4px;
+    font-size: 14px;
+    margin-bottom: 18px;
+}
+
+.source {
+    font-size: 14px;
+    opacity: 0.9;
+    margin-bottom: 10px;
+}
+
+h1 {
+    margin: 0 0 15px;
+    font-size: 34px;
+    font-weight: bold;
+    line-height: 1.25;
+}
+
+.desc {
+    font-size: 15px;
+    line-height: 1.6;
+    opacity: 0.9;
+}
+
+.pagination {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 18px;
+    margin-top: 25px;
+}
+
+.arrow {
+    width: 42px;
+    height: 42px;
+    background: #e0e0e0;
+    color: #333;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 4px;
+    font-size: 18px;
+}
+
+.arrow.dark {
+    background: #1f1f1f;
+    color: white;
+}
+
+.page {
+    color: #777;
+    font-size: 15px;
+}
+
+.page.active {
+    width: 26px;
+    height: 26px;
+    background: #1f1f1f;
+    color: white;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+</style>
+</head>
+<body>
+
+<div class="wrapper">
+    <div class="slider">
+        <div class="overlay"></div>
+        <div class="content">
+            <div class="tag">Football</div>
+            <div class="source">Agence France-Presse – 04 June 2023</div>
+            <h1>LIONEL MESSI LEAVING LIGUE 1 TEAM PARIS SAINT-GERMAIN, CLUB CONFIRMS</h1>
+            <div class="desc">
+                The EuroLeague Finals Top Scorer is the individual award for the player that gained the highest points in the EuroLeague Finals
+            </div>
+        </div>
+    </div>
+
+    <div class="pagination">
+        <div class="arrow">←</div>
+        <div class="page active">1</div>
+        <div class="page">2</div>
+        <div class="page">3</div>
+        <div class="page">4</div>
+        <div class="arrow dark">→</div>
+    </div>
+</div>
+
+</body>
+</html>

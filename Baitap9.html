@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Product Grid</title>
+<style>
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background: #ffffff;
+    color: #333;
+}
+
+.container {
+    width: 1200px;
+    margin: 30px auto;
+}
+
+.topbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #f7efe4;
+    padding: 15px 20px;
+    font-size: 14px;
+}
+
+.top-left {
+    display: flex;
+    gap: 15px;
+    align-items: center;
+}
+
+.top-right {
+    display: flex;
+    gap: 15px;
+    align-items: center;
+}
+
+select {
+    padding: 6px 10px;
+    border: 1px solid #ddd;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+    margin-top: 30px;
+}
+
+.card {
+    position: relative;
+    background: #fafafa;
+    border-radius: 6px;
+    overflow: hidden;
+}
+
+.card img {
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+}
+
+.badge {
+    position: absolute;
+    top: 12px;
+    left: 12px;
+    background: #f25c5c;
+    color: white;
+    font-size: 12px;
+    padding: 5px 8px;
+    border-radius: 50%;
+}
+
+.badge.new {
+    background: #3bb77e;
+    left: auto;
+    right: 12px;
+}
+
+.info {
+    padding: 15px;
+}
+
+.info h4 {
+    margin: 0 0 5px;
+    font-size: 16px;
+}
+
+.info span {
+    font-size: 13px;
+    color: #777;
+}
+
+.price {
+    margin-top: 10px;
+    font-size: 15px;
+    font-weight: bold;
+}
+
+.old {
+    font-size: 13px;
+    color: #aaa;
+    text-decoration: line-through;
+    margin-left: 6px;
+}
+
+.overlay {
+    position: absolute;
+    inset: 0;
+    background: rgba(0,0,0,0.6);
+    opacity: 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    transition: 0.3s;
+}
+
+.card:hover .overlay {
+    opacity: 1;
+}
+
+.add {
+    background: #f4c77a;
+    padding: 10px 20px;
+    font-size: 14px;
+    border-radius: 4px;
+    margin-bottom: 12px;
+}
+
+.actions {
+    display: flex;
+    gap: 15px;
+    font-size: 13px;
+    color: #eee;
+}
+</style>
+</head>
+<body>
+
+<div class="container">
+
+    <div class="topbar">
+        <div class="top-left">
+            <span>☰ Filter</span>
+            <span>Showing 1–16 of 32 results</span>
+        </div>
+        <div class="top-right">
+            <span>Show</span>
+            <select><option>16</option></select>
+            <span>Short by</span>
+            <select><option>Default</option></select>
+        </div>
+    </div>
+
+    <div class="grid">
+
+        <div class="card">
+            <span class="badge">-30%</span>
+            <img src="https://images.unsplash.com/photo-1505691938895-1758d7feb511">
+            <div class="info">
+                <h4>Slytherine</h4>
+                <span>Stylish cafe chair</span>
+                <div class="price">Rp 2.500.000 <span class="old">Rp 3.500.000</span></div>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1567016432779-094069958ea5">
+            <div class="overlay">
+                <div class="add">Add to cart</div>
+                <div class="actions">
+                    <span>Share</span>
+                    <span>Compare</span>
+                    <span>Like</span>
+                </div>
+            </div>
+            <div class="info">
+                <h4>Leviosa</h4>
+                <span>Stylish cafe chair</span>
+                <div class="price">Rp 2.500.000</div>
+            </div>
+        </div>
+
+        <div class="card">
+            <span class="badge">-50%</span>
+            <img src="https://images.unsplash.com/photo-1586023492125-27b2c045efd7">
+            <div class="info">
+                <h4>Lolito</h4>
+                <span>Luxury big sofa</span>
+                <div class="price">Rp 7.000.000 <span class="old">Rp 14.000.000</span></div>
+            </div>
+        </div>
+
+        <div class="card">
+            <span class="badge new">New</span>
+            <img src="https://images.unsplash.com/photo-1505693314127-1f5f5c7f06e2">
+            <div class="info">
+                <h4>Respira</h4>
+                <span>Outdoor bar table and stool</span>
+                <div class="price">Rp 500.000</div>
+            </div>
+        </div>
+
+        <div class="card">
+            <span class="badge">-30%</span>
+            <img src="https://images.unsplash.com/photo-1505691938895-1758d7feb511">
+            <div class="info">
+                <h4>Slytherine</h4>
+                <span>Stylish cafe chair</span>
+                <div class="price">Rp 2.500.000 <span class="old">Rp 3.500.000</span></div>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1567016432779-094069958ea5">
+            <div class="info">
+                <h4>Leviosa</h4>
+                <span>Stylish cafe chair</span>
+                <div class="price">Rp 2.500.000</div>
+            </div>
+        </div>
+
+        <div class="card">
+            <span class="badge">-50%</span>
+            <img src="https://images.unsplash.com/photo-1586023492125-27b2c045efd7">
+            <div class="info">
+                <h4>Lolito</h4>
+                <span>Luxury big sofa</span>
+                <div class="price">Rp 7.000.000 <span class="old">Rp 14.000.000</span></div>
+            </div>
+        </div>
+
+        <div class="card">
+            <span class="badge new">New</span>
+            <img src="https://images.unsplash.com/photo-1505693314127-1f5f5c7f06e2">
+            <div class="info">
+                <h4>Respira</h4>
+                <span>Outdoor bar table and stool</span>
+                <div class="price">Rp 500.000</div>
+            </div>
+        </div>
+
+    </div>
+
+</div>
+
+</body>
+</html>

@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>News Layout</title>
+<style>
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background: #ffffff;
+    color: #111;
+}
+
+.container {
+    width: 1200px;
+    margin: 20px auto;
+}
+
+.nav {
+    display: flex;
+    gap: 18px;
+    font-size: 14px;
+    border-bottom: 1px solid #e5e5e5;
+    padding-bottom: 10px;
+}
+
+.nav span {
+    cursor: pointer;
+}
+
+.content {
+    display: grid;
+    grid-template-columns: 2.2fr 1fr 1fr;
+    gap: 30px;
+    margin-top: 20px;
+}
+
+.main-news img {
+    width: 100%;
+    border-radius: 4px;
+}
+
+.main-news h1 {
+    font-size: 22px;
+    margin: 15px 0 8px;
+}
+
+.main-news p {
+    font-size: 14px;
+    color: #444;
+    line-height: 1.5;
+}
+
+.box {
+    border-left: 1px solid #e5e5e5;
+    padding-left: 20px;
+}
+
+.box h3 {
+    font-size: 13px;
+    background: #ffe600;
+    display: inline-block;
+    padding: 4px 6px;
+    margin: 0 0 12px;
+}
+
+.box ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.box li {
+    font-size: 14px;
+    padding: 10px 0;
+    border-bottom: 1px solid #e5e5e5;
+}
+
+.quick {
+    background: #f8f8f8;
+    padding: 15px;
+}
+
+.quick h3 {
+    background: none;
+    color: #000;
+    font-size: 13px;
+    margin-bottom: 10px;
+}
+
+.quick p {
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+.next {
+    color: #0066cc;
+    font-size: 14px;
+    margin-top: 10px;
+    display: inline-block;
+}
+
+.signup {
+    margin-top: 20px;
+    border-top: 1px solid #e5e5e5;
+    padding-top: 15px;
+}
+
+.signup input {
+    width: 100%;
+    padding: 8px;
+    margin-top: 8px;
+    border: 1px solid #ccc;
+}
+
+.signup button {
+    margin-top: 10px;
+    padding: 8px 12px;
+    background: #0066cc;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+</style>
+</head>
+<body>
+
+<div class="container">
+
+    <div class="nav">
+        <span>World</span>
+        <span>Politics</span>
+        <span>Business</span>
+        <span>Opinion</span>
+        <span>Tech</span>
+        <span>Science</span>
+        <span>Health</span>
+        <span>Sports</span>
+        <span>Entertainment</span>
+        <span>Travel</span>
+        <span>More</span>
+    </div>
+
+    <div class="content">
+
+        <div class="main-news">
+            <img src="https://images.unsplash.com/photo-1529070538774-1843cb3265df">
+            <h1>What One Photo Tells Us About North Korea’s Nuclear Program</h1>
+            <p>Clues from a propaganda photo reveal details about North Korea’s expanding weapons programs and internal politics.</p>
+        </div>
+
+        <div class="box">
+            <h3>TOP STORIES</h3>
+            <ul>
+                <li>PM unveils Shiva statue in Coimbatore on Mahashivratri</li>
+                <li>PM Modi: Kanpur train accident was a conspiracy</li>
+                <li>Sena, BJP have no option but to join hands again</li>
+                <li>Thousands bid adieu to martyred jawan in Kashmir</li>
+                <li>Jaya Bachchan’s niece Deepa floats political outfit</li>
+            </ul>
+        </div>
+
+        <div class="box quick">
+            <h3>QUICK BITES</h3>
+            <p><strong>Stocks Sell Off, Gold Rises Ahead of Trump Speech: Markets Wrap</strong></p>
+            <p>Global stocks retreated, erasing gains for the week as a jumble of corporate earnings compounded investor nervousness before a major speech from U.S. President Donald Trump.</p>
+            <span class="next">Next ></span>
+
+            <div class="signup">
+                <p><strong>Get the Quick Bites delivered to your inbox daily</strong></p>
+                <input type="email" placeholder="Enter your email">
+                <button>Sign Up</button>
+            </div>
+        </div>
+
+    </div>
+
+</div>
+
+</body>
+</html>
